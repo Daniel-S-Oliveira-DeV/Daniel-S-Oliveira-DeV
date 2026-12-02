@@ -4,7 +4,7 @@
 
 📍 Rio Branco, Acre — Brasil
 
-Sou desenvolvedor de software e profissional de Tecnologia da Informação com base sólida tanto em **Engenharia de Software (Backend & Desktop)** quanto em **Infraestrutura de Redes, Hardware, Bancos de Dados (PostgreSQL, SQLite e SQL) e Administração de Servidores**. Gosto de construir soluções práticas, seguras e focadas em resolver problemas reais de gestão, operação e automação.
+Sou desenvolvedor de software e profissional de Tecnologia da Informação com base sólida tanto em **Engenharia de Software (Backend & Desktop)** quanto em **Infraestrutura de Redes, Hardware, Bancos de Dados (PostgreSQL, SQLite e SQL) e Administração de Servidores**. Gosto de construir soluções práticas, seguras e focadas em resolver problemas reais de gestão e operação.
 
 ---
 
@@ -49,15 +49,15 @@ Sou desenvolvedor de software e profissional de Tecnologia da Informação com b
 
 ### 🔧 Áreas de Atuação e Interesse
 
-- **Desenvolvimento de Sistemas:** Programação Orientada a Objetos (POO), arquitetura multi-módulo, APIs REST e WebSockets com **Spring Boot**, aplicações Desktop (**JavaFX**), automação em Python e sistemas corporativos (ERP/PDV, ITSM e IWMS).
+- **Desenvolvimento de Sistemas:** Programação Orientada a Objetos (POO), estruturas de dados, arquitetura multi-módulo, APIs REST e WebSockets (**Spring Boot**), aplicações Desktop (**JavaFX**), automação em Python e sistemas corporativos (ERP/PDV, ITSM e IWMS).
 - **Infraestrutura e Redes:** Projeto e cabeamento de redes locais (LAN), containers com **Docker**, administração de **Windows Server** (Active Directory, DNS, DHCP, FSRM) e ambientes **Linux Ubuntu**.
-- **Segurança & Governança Digital:** Autenticação JWT, controle de acesso granular (RBAC), trilhas de auditoria, integridade de bancos de dados e boas práticas de desenvolvimento.
+- **Segurança & Governança Digital:** Autenticação JWT, controle de acesso granular (RBAC), trilhas de auditoria, integridade de bancos de dados, boas práticas de desenvolvimento e bem-estar digital.
 
 ---
 
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Daniel-S-Oliveira-DeV&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="160em" src="https://streak-stats.demolab.com?user=Daniel-S-Oliveira-DeV&theme=tokyonight&locale=pt_BR"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
