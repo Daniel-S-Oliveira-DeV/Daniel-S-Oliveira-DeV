@@ -25,9 +25,9 @@ Foco na construção de sistemas corporativos completos, seguros e prontos para 
 > **Status:** Em desenvolvimento (`v0.3.0-itsm`) • **Stack:** Java 21 LTS, Spring Boot 3, JavaFX, PostgreSQL 16, Docker, Flyway, WebSockets (STOMP)
 
 Suíte corporativa cliente-servidor **100% em Java** projetada para operar em intranet, estruturada em **monorepo multi-módulo Maven** (`shared-dto`, `server-api` e `desktop-client`):
-* **Segurança & Governança:** Autenticação **JWT com Refresh Token**, criptografia **BCrypt**, **RBAC granular** (cargos, permissões individuais e delegação temporária de aprovações), exclusão lógica e trilha de auditoria imutável (`audit_logs`).
-* **Service Desk (ITSM) & CMDB:** Gestão de ativos fixos e móveis, base de conhecimento, mini-almoxarifado, trava setorial, linha do tempo com notas internas, motor de **SLA com pausa automática**, avaliação CSAT e Banner de Incidente Massivo em tempo real.
-* **Roadmap (IWMS & Desktop Nativo):** Plantas baixas interativas com status em 4 cores ao vivo, reservas recorrentes com aprovação hierárquica, diagnóstico de hardware via OSHI e empacotamento nativo com `jpackage`.
+- **Segurança & Governança:** Autenticação **JWT com Refresh Token**, criptografia **BCrypt**, **RBAC granular** (cargos, permissões individuais e delegação temporária de aprovações), exclusão lógica e trilha de auditoria imutável (`audit_logs`).
+- **Service Desk (ITSM) & CMDB:** Gestão de ativos fixos e móveis, base de conhecimento, mini-almoxarifado, trava setorial, linha do tempo com notas internas, motor de **SLA com pausa automática**, avaliação CSAT e Banner de Incidente Massivo em tempo real.
+- **Roadmap (IWMS & Desktop Nativo):** Plantas baixas interativas com status em 4 cores ao vivo, reservas recorrentes com aprovação hierárquica, diagnóstico de hardware via OSHI e empacotamento nativo com `jpackage`.
 
 ---
 
@@ -35,9 +35,9 @@ Suíte corporativa cliente-servidor **100% em Java** projetada para operar em in
 > **Status:** [Release v1.0.0 disponível](https://github.com/Daniel-S-Oliveira-DeV/Sistema-Vendas-ERP-PDV/releases) • **Stack:** Java 21, JavaFX, SQLite, OpenPDF
 
 Sistema comercial desktop 100% offline, distribuído como executável pronto para uso:
-* **Frente de Caixa (PDV) & Turnos:** Abertura de caixa, sangria, suprimento, fechamento assistido, estorno transacional com *rollback* de estoque (Kardex) e emissão de cupom térmico 80mm em PDF.
-* **Financeiro & Crédito:** Controle de vendas a prazo com limite por cliente, cálculo automático de juros e alertas de inadimplência.
-* **White-Label & BI Local:** Personalização de marca e CNPJ pelo usuário final, backup em 1 clique e relatórios gerenciais em PDF com apuração de CMV, perdas e Lucro Líquido.
+- **Frente de Caixa (PDV) & Turnos:** Abertura de caixa, sangria, suprimento, fechamento assistido, estorno transacional com *rollback* de estoque (Kardex) e emissão de cupom térmico 80mm em PDF.
+- **Financeiro & Crédito:** Controle de vendas a prazo com limite por cliente, cálculo automático de juros e alertas de inadimplência.
+- **White-Label & BI Local:** Personalização de marca e CNPJ pelo usuário final, backup em 1 clique e relatórios gerenciais em PDF com apuração de CMV, perdas e Lucro Líquido.
 
 ---
 
@@ -53,20 +53,23 @@ Sistema comercial desktop 100% offline, distribuído como executável pronto par
 
 ### 🔧 Áreas de Atuação
 
-* **Arquitetura & Engenharia de Software:** POO, monorepos multi-módulo, APIs REST e WebSockets (**Spring Boot**), aplicações desktop nativas (**JavaFX**), automações em Python e sistemas corporativos (ERP/PDV, ITSM e IWMS).
-* **Infraestrutura & Redes:** Projeto e cabeamento de redes locais (LAN), containers com **Docker**, administração de **Windows Server** (Active Directory, DNS, DHCP, FSRM) e servidores **Linux Ubuntu**.
-* **Segurança & Governança:** Autenticação JWT, controle de acesso granular (RBAC), trilhas de auditoria, integridade relacional de dados e boas práticas de desenvolvimento.
+- **Arquitetura & Engenharia de Software:** POO, monorepos multi-módulo, APIs REST e WebSockets (**Spring Boot**), aplicações desktop nativas (**JavaFX**), automações em Python e sistemas corporativos (ERP/PDV, ITSM e IWMS).
+- **Infraestrutura & Redes:** Projeto e cabeamento de redes locais (LAN), containers com **Docker**, administração de **Windows Server** (Active Directory, DNS, DHCP, FSRM) e servidores **Linux Ubuntu**.
+- **Segurança & Governança:** Autenticação JWT, controle de acesso granular (RBAC), trilhas de auditoria, integridade relacional de dados e boas práticas de desenvolvimento.
 
 ---
 
 ### 📊 Atividade & Linguagens no GitHub
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight&title_color=70a5fd&text_color=c0caf5&bg_color=1a1b27&border_color=2f3549"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Daniel-S-Oliveira-DeV&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=false"/>
+  <img src="https://img.shields.io/github/followers/Daniel-S-Oliveira-DeV?label=Seguidores&style=for-the-badge&logo=github&color=70a5fd&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/github/stars/Daniel-S-Oliveira-DeV?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&color=bf91f3&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/github/last-commit/Daniel-S-Oliveira-DeV/nexuscorp-suite?label=NexusCorp%20Atualizado&style=for-the-badge&logo=git&color=38bdae&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/github/v/release/Daniel-S-Oliveira-DeV/Sistema-Vendas-ERP-PDV?label=ERP%20PDV%20Release&style=for-the-badge&logo=openjdk&color=ED8B00&labelColor=1a1b27"/>
 </div>
