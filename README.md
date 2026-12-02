@@ -1,13 +1,9 @@
-<div align="center">
-
 # Olá, eu sou o Daniel 👋
 
 **Desenvolvedor Backend & Desktop (Java) | Infraestrutura de Redes & Servidores**
 
-🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em engenharia de dados  
+🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em Inteligência Artificial  
 📍 Rio Branco, Acre — Brasil
-
-</div>
 
 ---
 
@@ -54,6 +50,7 @@ Sistema comercial desktop 100% offline, distribuído como executável pronto par
 ### 🔧 Áreas de Atuação
 
 - **Arquitetura & Engenharia de Software:** POO, monorepos multi-módulo, APIs REST e WebSockets (**Spring Boot**), aplicações desktop nativas (**JavaFX**), automações em Python e sistemas corporativos (ERP/PDV, ITSM e IWMS).
+- **Versionamento & Ciclo de Entrega:** Controle de versão com **Git e GitHub**, fluxo de *branches* (`main`/`develop`), colaboração via *Pull Requests*, *tags* semânticas, publicação de *releases* e versionamento de schemas de banco de dados (**Flyway**).
 - **Infraestrutura & Redes:** Projeto e cabeamento de redes locais (LAN), containers com **Docker**, administração de **Windows Server** (Active Directory, DNS, DHCP, FSRM) e servidores **Linux Ubuntu**.
 - **Segurança & Governança:** Autenticação JWT, controle de acesso granular (RBAC), trilhas de auditoria, integridade relacional de dados e boas práticas de desenvolvimento.
 
@@ -61,15 +58,13 @@ Sistema comercial desktop 100% offline, distribuído como executável pronto par
 
 ### 📊 Atividade & Linguagens no GitHub
 
-<div align="center">
+<p>
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
+</p>
 
-<br/>
-
-<div align="center">
+<p>
   <img src="https://img.shields.io/github/followers/Daniel-S-Oliveira-DeV?label=Seguidores&style=for-the-badge&logo=github&color=70a5fd&labelColor=1a1b27"/>
   <img src="https://img.shields.io/github/stars/Daniel-S-Oliveira-DeV?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&color=bf91f3&labelColor=1a1b27"/>
   <img src="https://img.shields.io/github/last-commit/Daniel-S-Oliveira-DeV/nexuscorp-suite?label=NexusCorp%20Atualizado&style=for-the-badge&logo=git&color=38bdae&labelColor=1a1b27"/>
   <img src="https://img.shields.io/github/v/release/Daniel-S-Oliveira-DeV/Sistema-Vendas-ERP-PDV?label=ERP%20PDV%20Release&style=for-the-badge&logo=openjdk&color=ED8B00&labelColor=1a1b27"/>
-</div>
+</p>
