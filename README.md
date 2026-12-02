@@ -3,9 +3,7 @@
 **Desenvolvedor Backend & Desktop (Java) | Infraestrutura de Redes & Servidores**
 
 🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em Inteligência Artificial
-
-<p align="center">📍 Rio Branco, Acre — Brasil</p>
-
+📍 Rio Branco, Acre — Brasil
 ---
 
 ### 👨‍💻 Sobre Mim
