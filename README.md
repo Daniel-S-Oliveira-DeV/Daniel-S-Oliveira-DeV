@@ -4,7 +4,7 @@
 
 **Desenvolvedor Backend & Desktop (Java) | Infraestrutura de Redes & Servidores**
 
-🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em Inteligência Artificial  
+🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em engenharia de dados  
 📍 Rio Branco, Acre — Brasil
 
 </div>
