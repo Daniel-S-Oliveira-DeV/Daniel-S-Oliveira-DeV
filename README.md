@@ -2,8 +2,9 @@
 
 **Desenvolvedor Backend & Desktop (Java) | Infraestrutura de Redes & Servidores**
 
-🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em Inteligência Artificial  
-📍 Rio Branco, Acre — Brasil
+🎓 Análise e Desenvolvimento de Sistemas (ADS) • 💻 Técnico em Informática • 📊 Pós em Inteligência Artificial
+
+<p align="center">📍 Rio Branco, Acre — Brasil</p>
 
 ---
 
@@ -58,9 +59,19 @@ Sistema comercial desktop 100% offline, distribuído como executável pronto par
 
 ### 📊 Atividade & Linguagens no GitHub
 
-<p>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight"/>
-</p>
+<table>
+  <tr>
+    <td valign="top" width="46%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-S-Oliveira-DeV&layout=compact&langs_count=6&theme=tokyonight" alt="Linguagens mais usadas"/>
+    </td>
+    <td valign="top" width="54%">
+      <b>🚧 Em Construção Agora & Estudos</b><br/><br/>
+      • <b>Construindo:</b> <i>NexusCorp Suite</i> — Etapa 4 (IWMS, WebSockets STOMP e Analytics).<br/>
+      • <b>Entregue:</b> <i>Sistema ERP & PDV White-Label</i> (<code>v1.0.0</code>, executável JavaFX + SQLite).<br/>
+      • <b>Aprofundando:</b> Arquitetura multi-módulo, Segurança (JWT/RBAC), Docker e Inteligência Artificial.
+    </td>
+  </tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/github/followers/Daniel-S-Oliveira-DeV?label=Seguidores&style=for-the-badge&logo=github&color=70a5fd&labelColor=1a1b27"/>
